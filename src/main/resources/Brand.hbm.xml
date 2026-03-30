@@ -1,0 +1,12 @@
+<hibernate-mapping xmlns="http://www.hibernate.org/xsd/orm/hbm">
+    <class name="org.example.models.Brand" table="brand">
+       <id name="id">
+           <generator class="native"></generator>
+
+       </id>
+        <property name="name">
+
+        </property>
+    </class>
+
+</hibernate-mapping>
