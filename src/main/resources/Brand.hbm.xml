@@ -9,5 +9,8 @@
             <generator class="native"/>
         </id>
         <property name="name" />
+
+        <one-to-one name="product" class="org.example.models.Product" cascade="all"/>
+
     </class>
 </hibernate-mapping>

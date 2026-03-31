@@ -24,6 +24,8 @@ public class Main {
         Product product=new Product();
 
         brand.setName("Nike");
+        product.setName("jordan");
+        brand.setProduct(product);
         session.save(brand);
 
         tx.commit();

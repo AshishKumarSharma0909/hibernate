@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="org.example.models.Product" table="product">
+        <id name="id">
+            <generator class="native"/>
+        </id>
+        <property name="name"/>
+        <property name="price"/>
+
+        <!-- One product is linked to exactly one brand -->
+        <one-to-one name="brand" class="org.example.models.Brand" cascade="all"/>
+    </class>
+</hibernate-mapping>
